@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Johana !
 
-<!--
-**RiveraJoachin/RiveraJoachin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student @ Texas State University | Graduating May 2026
 
-Here are some ideas to get you started:
+💻 Passionate about Machine Learning & Artificial Intelligence
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔍 Currently exploring: Computer Vision, Deep Learning, and AI applications
+
+🌱 Building projects in: Python, OCR systems, neural networks, and automated systems
+
+💡 Always learning and looking for opportunities to apply ML/AI to real-world problems
+
+📫 Open to collaborations and internship opportunities in Software Engineering & ML
