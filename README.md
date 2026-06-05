@@ -1,6 +1,6 @@
 ## Hi, I'm Johana !
 
-🎓 Computer Science student @ Texas State University | Graduating May 2026
+🎓 Computer Science Alumni @ Texas State University | Graduated May 2026
 
 💻 Passionate about Machine Learning & Artificial Intelligence
 
